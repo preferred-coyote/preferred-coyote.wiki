@@ -7,6 +7,7 @@ Here is a compilation of some good resources to help with our project:
 * [Repo with good React examples](https://github.com/enaqx/awesome-react)
 * [React tutorial for dummies](https://www.codementor.io/reactjs/tutorial/react-vs-angularjs)
 * [React tutorial on flux architecture](https://www.codementor.io/reactjs/tutorial/react-js-flux-architecture-tutorial)
+
 ##WebRTC & Audio Things
 * [Getting started with WebRTC](http://www.html5rocks.com/en/tutorials/webrtc/basics/)
 * [Capturing audio and video in HTML5](http://www.html5rocks.com/en/tutorials/getusermedia/intro/)

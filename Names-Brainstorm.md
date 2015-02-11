@@ -1,0 +1,12 @@
+* voicr
+* voicefind
+* converse.ly
+* chatr
+* speakr
+* blurt
+* prattle
+* chitch.at
+* grapevine
+* gabber
+* gabbr
+* yakr

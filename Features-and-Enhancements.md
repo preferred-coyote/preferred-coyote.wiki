@@ -1,10 +1,10 @@
 ##Features
 
-* user profiles
+* user profiles -> editing functionality
 * authentication with social networking accounts
 * two-way private communication
 * randomization || be paired with partners by interest
-* search/browse users
+* search/browse users + features
 * ability to add/remove interests
 * pre-voice private chatrooms
 * clean UI

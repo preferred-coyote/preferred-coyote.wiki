@@ -18,3 +18,6 @@
 * user ratings & endorsements
 * age verification
 * user avatars/profile pictures
+* data tracking (e.g. time spent on application, amount of time chatting, etc.)
+* admin panel
+* audio visualization

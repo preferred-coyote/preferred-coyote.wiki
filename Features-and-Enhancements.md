@@ -1,0 +1,20 @@
+##Features
+
+* user profiles
+* authentication with social networking accounts
+* two-way private communication
+* randomization || be paired with partners by interest
+* search/browse users
+* ability to add/remove interests
+* pre-voice private chatrooms
+* clean UI
+
+##Enhancements
+
+* multi-way communication for group chats
+* friends lists
+* built-in voice modifier
+* mobile
+* user ratings & endorsements
+* age verification
+* user avatars/profile pictures

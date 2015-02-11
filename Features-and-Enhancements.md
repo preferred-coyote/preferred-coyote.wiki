@@ -21,4 +21,5 @@
 * data tracking (e.g. time spent on application, amount of time chatting, etc.)
 * admin panel
 * audio visualization
-* freemium options - > integration with Stripe, etc. and charge on 
+* freemium options - > integration with Stripe, etc. and charge on
+* 3js for avatars

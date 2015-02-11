@@ -1,5 +1,18 @@
 Here is a compilation of some good resources to help with our project:
 
+##Style
 * [AirBnb's Javascript Style Guide](https://github.com/airbnb/javascript)
+
+##React
 * [Repo with good React examples](https://github.com/enaqx/awesome-react)
+
+##WebRTC & Audio Things
+* [Getting started with WebRTC](http://www.html5rocks.com/en/tutorials/webrtc/basics/)
 * [Capturing audio and video in HTML5](http://www.html5rocks.com/en/tutorials/getusermedia/intro/)
+
+##Isomorphic
+* [Serverside Isomorphic Rendering with React and Node](https://www.youtube.com/watch?v=8wfY4TGtMUo)
+* [Building Isomorphic apps](https://www.youtube.com/watch?v=CH6icJbLhlI)
+
+##Others
+* [PeerJS](http://peerjs.com/)

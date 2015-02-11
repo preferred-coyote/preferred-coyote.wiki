@@ -1,7 +1,6 @@
 #Table of Contents
 
-Name Brainstorm
-Features & Enhancements
+[Names Brainstorm](https://github.com/preferred-coyote/preferred-coyote/wiki/Names-Brainstorm)<br>
+[Features & Enhancements](https://github.com/preferred-coyote/preferred-coyote/wiki/Features-and-Enhancements)
 
 ***
-

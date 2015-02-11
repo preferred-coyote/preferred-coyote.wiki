@@ -5,7 +5,7 @@ Here is a compilation of some good resources to help with our project:
 
 ##React
 * [Repo with good React examples](https://github.com/enaqx/awesome-react)
-* [React tutorial for dumbies](https://www.codementor.io/reactjs/tutorial/react-vs-angularjs)
+* [React tutorial for dummies](https://www.codementor.io/reactjs/tutorial/react-vs-angularjs)
 
 ##WebRTC & Audio Things
 * [Getting started with WebRTC](http://www.html5rocks.com/en/tutorials/webrtc/basics/)

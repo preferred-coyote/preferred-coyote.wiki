@@ -10,6 +10,7 @@ Here is a compilation of some good resources to help with our project:
 * [Repo with good React examples](https://github.com/enaqx/awesome-react)
 * [React tutorial for dummies](https://www.codementor.io/reactjs/tutorial/react-vs-angularjs)
 * [React tutorial on flux architecture](https://www.codementor.io/reactjs/tutorial/react-js-flux-architecture-tutorial)
+* [Props vs. States](https://github.com/uberVU/react-guide/blob/master/props-vs-state.md#readme)
 
 ##WebRTC & Audio Things
 * [Getting started with WebRTC](http://www.html5rocks.com/en/tutorials/webrtc/basics/)

@@ -3,6 +3,9 @@ Here is a compilation of some good resources to help with our project:
 ##Style
 * [AirBnb's Javascript Style Guide](https://github.com/airbnb/javascript)
 
+##Gulp
+* [Getting Started with Gulp](http://travismaynard.com/writing/getting-started-with-gulp)
+
 ##React
 * [Repo with good React examples](https://github.com/enaqx/awesome-react)
 * [React tutorial for dummies](https://www.codementor.io/reactjs/tutorial/react-vs-angularjs)

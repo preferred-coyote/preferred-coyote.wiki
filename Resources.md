@@ -25,3 +25,6 @@ Here is a compilation of some good resources to help with our project:
 
 ##Others
 * [PeerJS](http://peerjs.com/)
+
+##Useful tools
+* [Browserify](http://browserify.org/) - Allows you to require('modules') in the browser by bundling up all of your dependencies.

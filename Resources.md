@@ -18,6 +18,7 @@ Here is a compilation of some good resources to help with our project:
 ##Isomorphic
 * [Serverside Isomorphic Rendering with React and Node](https://www.youtube.com/watch?v=8wfY4TGtMUo)
 * [Building Isomorphic apps](https://www.youtube.com/watch?v=CH6icJbLhlI)
+* [Creating isomorphic apps with React and Node](http://www.htmlxprs.com/post/20/creating-isomorphic-apps-with-react-and-nodejs)
 
 ##Authentication
 * [Auth with React](https://github.com/rackt/react-router/tree/master/examples/auth-flow)
